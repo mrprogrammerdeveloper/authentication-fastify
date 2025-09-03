@@ -33,9 +33,3 @@
 -   MongoDB (local یا Atlas)
 -   npm
 
-### نصب
-
-1. **کلون کردن ریپازیتوری**
-```bash
-git clone [your-repo-url]
-cd fastify-auth-api
